@@ -1,4 +1,4 @@
-> **Archiv · Historické podklady**. Jedinou platnou specifikací je [Access Guardian v0.5](../Access-Guardian-v0.5.md).
+> **Archiv · Historické podklady**. Jedinou platnou specifikací je [Access Guardian v0.6](../Access-Guardian-v0.6.md).
 
 # Oponentury a rozhodnutí · 30. 12. 2026
 

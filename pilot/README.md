@@ -1,4 +1,4 @@
-> **Archiv · Historické podklady**. Jedinou platnou specifikací je [Access Guardian v0.5](../docs/Access-Guardian-v0.5.md).
+> **Archiv · Historické podklady**. Jedinou platnou specifikací je [Access Guardian v0.6](../docs/Access-Guardian-v0.6.md).
 
 # Pilot A · A-SYN-01
 

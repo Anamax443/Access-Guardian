@@ -1,15 +1,18 @@
 # Access Guardian
 
-Audit přístupových oprávnění a bezpečnostních konfigurací, dohled nad přístupy a vyhodnocování rizikového chování uživatelů i automatizací.
+**Co kde běží, pod jakým účtem, kam se to připojuje a co to skutečně dělá?**
+
+Access Guardian má správci poskytnout průběžný přehled o procesech, službách, skriptech a AI agentech v síti i v připojených cloudových službách. Propojuje návrh inventury běhů, mapy oprávnění a kontroly operací na cílových systémech. Cílem je odhalit neznámou automatizaci, omezit zneužití oprávnění a ověřit, že ochrana funguje.
 
 ## Jediná platná specifikace
 
-**[Access Guardian v0.5](docs/Access-Guardian-v0.5.md)** · 31. 12. 2026
+**[Access Guardian v0.6 – přehled provozu sítě a ochrana před zneužitím AI agentů](docs/Access-Guardian-v0.6.md)** · 31. 12. 2026
 
-Jediný dokument pro aktuální požadavky, laboratorní postupy, schémata, modely a přejímky. V0.5 nahrazuje všechny předchozí specifikace Access Guardian včetně pracovního vydání v0.4. Prvním krokem je izolovaná laboratoř A. Použití skutečných údajů ani produkční nasazení není schváleno.
+Začněte ukázkou pohledu správce, hlavním pilotem v § 1 a scénáři T26–T33 v § 12. Příloha V obsahuje spustitelný model rozhodování. Historické příklady změn účtů a oprávnění slouží jako doplňkové zkoušky.
 
 ## Archiv pilotu a oponentur
 
+- [Archivní specifikace v0.5](docs/Access-Guardian-v0.5.md)
 - [Archivní specifikace v0.3](docs/Access-Guardian-v0.3.md)
 - [Pilot A – protokol T01 a T15](pilot/Access-Guardian-A-pilot-T01-T15.md)
 - [Spuštění modelu a interpretace výsledků](pilot/README.md)
@@ -34,7 +37,7 @@ Dokument zachycuje motivaci, požadavky, jejich vývoj, rozsah první fáze, ote
 
 ## Určující zásady
 
-- První výstup je hluboký audit současného stavu s důkazy a prioritami nápravy. Nevyžaduje tříměsíční čekání.
+- Hlavní přehled spojuje běh programu, použité identity, cíle, operace a chybějící důkazy.
 - Maximálně využít existující nástroje, standardní rozhraní a procesy. Vlastní kód pouze pro ověřené mezery.
 - Chránit firmu i při neuváženém použití AI zaměstnanci; omezení musí vynucovat prostředí.
 - Zkoumat přímá i nepřímá oprávnění a cesty mezi stanicemi, identitami, daty, produkcí a zálohami.
@@ -43,7 +46,7 @@ Dokument zachycuje motivaci, požadavky, jejich vývoj, rozsah první fáze, ote
 
 ## Stav
 
-Byly ověřeny syntetické modely A-SYN-01, A-SYN-02 a B-SYN-01 i strukturální část T25. Aktuální spustitelné ukázky jsou v přílohách I–III specifikace v0.5. Model rozpoznal čtyři vložené rizikové vazby a jednu ztrátu čtení po odebrání položky Everyone. T01 a T15 zůstávají otevřené do ověření exportů a skutečného přístupu ve Windows. Produkční auditní systém zatím není nasazen v rámci tohoto pilotu.
+Návrh a syntetické modely. AG-SYN-06 ověřuje osm předem připravených případů vyhodnocení. Nativní zkoušky, skutečná detekce a vynucení na cílech zůstávají otevřené. Použití údajů pracovníků ani produkční nasazení není schváleno.
 
 ## Data
 

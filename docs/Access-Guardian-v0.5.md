@@ -1,3 +1,5 @@
+> **Archiv · Neplatná specifikace**. Jedinou platnou specifikací je [Access Guardian v0.6](Access-Guardian-v0.6.md).
+
 # Access Guardian v0.5 – technická specifikace a laboratorní protokol
 
 **AG-0.5 · 31. 12. 2026 · Jediná platná specifikace projektu**
