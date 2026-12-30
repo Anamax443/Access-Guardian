@@ -1,3 +1,5 @@
+> **Archiv · Historické podklady**. Jedinou platnou specifikací je [Access Guardian v0.5](../Access-Guardian-v0.5.md).
+
 # Oponentury a rozhodnutí · 30. 12. 2026
 
 Pět přiložených posudků je zachováno v původním znění se sjednocenými názvy souborů. Připomínky vložené přímo do diskuse jsou shrnuty níže a ve vypořádání. Hodnocení se vztahují k různým kritériím a nelze je zaměňovat za výsledky zkoušek.

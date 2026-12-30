@@ -2,15 +2,20 @@
 
 Audit přístupových oprávnění a bezpečnostních konfigurací, dohled nad přístupy a vyhodnocování rizikového chování uživatelů i automatizací.
 
-## Technická specifikace a výsledky
+## Jediná platná specifikace
 
-[Access Guardian v0.3](docs/Access-Guardian-v0.3.md) rozděluje práci na audit identit a závislostí (A), kvalitu důkazů (B) a experiment s automatizací (C). Obsahuje dvě schémata, matici P-01 až P-20 a 21 přejímacích testů.
+**[Access Guardian v0.5](docs/Access-Guardian-v0.5.md)** · 31. 12. 2026
 
+Jediný dokument pro aktuální požadavky, laboratorní postupy, schémata, modely a přejímky. V0.5 nahrazuje všechny předchozí specifikace Access Guardian včetně pracovního vydání v0.4. Prvním krokem je izolovaná laboratoř A. Použití skutečných údajů ani produkční nasazení není schváleno.
+
+## Archiv pilotu a oponentur
+
+- [Archivní specifikace v0.3](docs/Access-Guardian-v0.3.md)
 - [Pilot A – protokol T01 a T15](pilot/Access-Guardian-A-pilot-T01-T15.md)
 - [Spuštění modelu a interpretace výsledků](pilot/README.md)
 - [Oponentury, jejich vypořádání a otevřená rozhodnutí](docs/reviews/README.md)
 
-## Historie návrhu
+## Historie návrhu · archiv
 
 [Access Guardian v0.2 – návrh pro pilot](docs/Access-Guardian-v0.2.md) popisuje audit závislostí účtů, pravidla pro příjem a karanténu dat, kontrolu důvěryhodnosti a sledování síťové aktivity procesů bez dešifrování. Obsahuje 14 přejímacích testů.
 
@@ -38,7 +43,7 @@ Dokument zachycuje motivaci, požadavky, jejich vývoj, rozsah první fáze, ote
 
 ## Stav
 
-Proběhl syntetický běh A-SYN-01. Model rozpoznal čtyři vložené rizikové vazby a jednu ztrátu čtení po odebrání položky Everyone. T01 a T15 zůstávají otevřené do ověření exportů a skutečného přístupu ve Windows. Produkční auditní systém zatím není nasazen v rámci tohoto pilotu.
+Byly ověřeny syntetické modely A-SYN-01, A-SYN-02 a B-SYN-01 i strukturální část T25. Aktuální spustitelné ukázky jsou v přílohách I–III specifikace v0.5. Model rozpoznal čtyři vložené rizikové vazby a jednu ztrátu čtení po odebrání položky Everyone. T01 a T15 zůstávají otevřené do ověření exportů a skutečného přístupu ve Windows. Produkční auditní systém zatím není nasazen v rámci tohoto pilotu.
 
 ## Data
 

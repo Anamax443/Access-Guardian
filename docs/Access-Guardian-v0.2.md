@@ -1,3 +1,5 @@
+> **Archiv · Neplatná specifikace**. Jedinou platnou specifikací je [Access Guardian v0.5](Access-Guardian-v0.5.md).
+
 # Access Guardian v0.2 – technická specifikace
 
 **30. 12. 2026 · Návrh pro oponenturu a pilot · Veřejná verze**

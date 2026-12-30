@@ -1,3 +1,5 @@
+> **Archiv · Historické podklady**. Jedinou platnou specifikací je [Access Guardian v0.5](../docs/Access-Guardian-v0.5.md).
+
 # Pilot A · A-SYN-01
 
 [Protokol s výsledky, šablonou reportu a maticí A04](Access-Guardian-A-pilot-T01-T15.md) vychází ze [specifikace v0.3](../docs/Access-Guardian-v0.3.md). Používá jen syntetické identity. Test je samostatný a pracuje v paměti bez připojení k síti.
