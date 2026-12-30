@@ -2,7 +2,15 @@
 
 Audit přístupových oprávnění a bezpečnostních konfigurací, dohled nad přístupy a vyhodnocování rizikového chování uživatelů i automatizací.
 
-## Technická specifikace
+## Technická specifikace a výsledky
+
+[Access Guardian v0.3](docs/Access-Guardian-v0.3.md) rozděluje práci na audit identit a závislostí (A), kvalitu důkazů (B) a experiment s automatizací (C). Obsahuje dvě schémata, matici P-01 až P-20 a 21 přejímacích testů.
+
+- [Pilot A – protokol T01 a T15](pilot/Access-Guardian-A-pilot-T01-T15.md)
+- [Spuštění modelu a interpretace výsledků](pilot/README.md)
+- [Oponentury, jejich vypořádání a otevřená rozhodnutí](docs/reviews/README.md)
+
+## Historie návrhu
 
 [Access Guardian v0.2 – návrh pro pilot](docs/Access-Guardian-v0.2.md) popisuje audit závislostí účtů, pravidla pro příjem a karanténu dat, kontrolu důvěryhodnosti a sledování síťové aktivity procesů bez dešifrování. Obsahuje 14 přejímacích testů.
 
@@ -30,7 +38,7 @@ Dokument zachycuje motivaci, požadavky, jejich vývoj, rozsah první fáze, ote
 
 ## Stav
 
-Definice projektu před pilotem a výběrem nástrojů. Tento repozitář zatím nedodává implementovaný auditní systém.
+Proběhl syntetický běh A-SYN-01. Model rozpoznal čtyři vložené rizikové vazby a jednu ztrátu čtení po odebrání položky Everyone. T01 a T15 zůstávají otevřené do ověření exportů a skutečného přístupu ve Windows. Produkční auditní systém zatím není nasazen v rámci tohoto pilotu.
 
 ## Data
 
