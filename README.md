@@ -8,6 +8,11 @@ Audit přístupových oprávnění a bezpečnostních konfigurací, dohled nad p
 
 Dokument zachycuje motivaci, požadavky, jejich vývoj, rozsah první fáze, otevřené otázky a odkazy na podklady. Jde o uspořádaný záznam konverzace, nikoliv doslovný přepis.
 
+## Autentizace a správa identit
+
+- [Vzorový standard a implementační příručka v1.0 (PDF)](docs/Autentizace_a_sprava_identit_vzorovy_standard_v1.0_.pdf) – aktuální podklad pro návrh auditních kontrol. Bod P-05 na straně 4 popisuje evidenci prostředků správců T3 a testování záložního prostředku.
+- [Firemní autentizace a správa identit v0.4 (PDF)](docs/Firemni_autentizace_a_sprava_identit_v0.4_.pdf) – starší návrh pro porovnání vývoje pravidel.
+
 ## Určující zásady
 
 - První výstup je hluboký audit současného stavu s důkazy a prioritami nápravy. Nevyžaduje tříměsíční čekání.
