@@ -2,6 +2,12 @@
 
 Audit přístupových oprávnění a bezpečnostních konfigurací, dohled nad přístupy a vyhodnocování rizikového chování uživatelů i automatizací.
 
+## Technická specifikace
+
+[Access Guardian v0.2 – návrh pro pilot](docs/Access-Guardian-v0.2.md) popisuje audit závislostí účtů, pravidla pro příjem a karanténu dat, kontrolu důvěryhodnosti a sledování síťové aktivity procesů bez dešifrování. Obsahuje 14 přejímacích testů.
+
+Schémata pro stejnou sestavu zařízení ukazují [běžný provoz](docs/media/Access-Guardian-schema.png) a [kompromitaci PC02](docs/media/Access-Guardian-PC02.png).
+
 ## Filozofický základ
 
 [Filozofie projektu a záznam výchozí konverzace](docs/FILOZOFIE_A_VYCHOZI_KONVERZACE.md)
