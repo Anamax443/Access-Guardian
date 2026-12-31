@@ -10,6 +10,8 @@ Access Guardian má správci poskytnout průběžný přehled o procesech, služ
 
 **Platí spolu s ní: [Rozhodnutí 01 – vlastní hlídač a čtení přes API](docs/ROZHODNUTI-01-sber-pres-API.md).** Kde se liší, má přednost.
 
+**[Video: Kdo co dělá v naší síti?](docs/media/Access-Guardian-kdo-co-dela-v-siti.mp4)** (3:45, [titulky](docs/media/Access-Guardian-kdo-co-dela-v-siti.srt)) vysvětluje návrh bez technických znalostí. Používá ukázková data.
+
 Začněte ukázkou pohledu správce, hlavním pilotem v § 1 a scénáři T26–T33 v § 12. Příloha V obsahuje spustitelný model rozhodování. Historické příklady změn účtů a oprávnění slouží jako doplňkové zkoušky.
 
 ## Archiv pilotu a oponentur
