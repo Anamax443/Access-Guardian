@@ -8,6 +8,8 @@ Access Guardian má správci z jednoho místa ukázat programy, služby, skripty
 
 > **Stav projektu · 31. 12. 2026.** AG-0.6 je jediná platná specifikace. Nahrazuje v0.5 a všechna předchozí vydání. Jde o návrh systému s ověřenými syntetickými příklady. V podnikové síti dosud nebylo prokázáno vyhledávání agentů, průběžné pokrytí ani účinnost ochrany.
 
+> **Změna · 31. 12. 2026.** Vlastní sběr už není odložený a server čte z počítačů přes API. Přednost má [Rozhodnutí 01](ROZHODNUTI-01-sber-pres-API.md).
+
 ## Co musí správce vidět po otevření systému
 
 Výchozí pohled zobrazuje změny od poslední kontroly a aktuální pokrytí. Nad stejnými daty lze přepnout mezi zařízením, účtem, programem, cílem a chráněným prostředkem. Ukázka níže používá smyšlená data. Časy jsou v UTC.

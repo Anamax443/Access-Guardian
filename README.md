@@ -8,6 +8,8 @@ Access Guardian má správci poskytnout průběžný přehled o procesech, služ
 
 **[Access Guardian v0.6 – přehled provozu sítě a ochrana před zneužitím AI agentů](docs/Access-Guardian-v0.6.md)** · 31. 12. 2026
 
+**Platí spolu s ní: [Rozhodnutí 01 – vlastní hlídač a čtení přes API](docs/ROZHODNUTI-01-sber-pres-API.md).** Kde se liší, má přednost.
+
 Začněte ukázkou pohledu správce, hlavním pilotem v § 1 a scénáři T26–T33 v § 12. Příloha V obsahuje spustitelný model rozhodování. Historické příklady změn účtů a oprávnění slouží jako doplňkové zkoušky.
 
 ## Archiv pilotu a oponentur
