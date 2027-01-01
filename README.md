@@ -55,3 +55,7 @@ Návrh a syntetické modely. AG-SYN-06 ověřuje osm předem připravených př�
 ## Data
 
 Repozitář je veřejný. Nezveřejňovat zde interní inventáře, skutečné auditní reporty a logy, přihlašovací údaje ani produkční data.
+
+## Vazby na Guardian Suite
+
+[Návrh předávání pozorování](docs/Integrace-Guardian-Suite.md) popisuje oddělení identity procesu od vlastníka služby a návaznost na [Dependency Guardian](https://github.com/Anamax443/Dependency-Guardian). Rozhodnutí 01 zůstává v platnosti.
