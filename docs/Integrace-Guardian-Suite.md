@@ -15,3 +15,9 @@ Služba exportu na SRV01 změnila běhovou identitu. Oprávněný odběratel obd
 - Při nedostupnosti odběratele pokračuje místní evidence podle vlastních pravidel retence.
 
 **Ověření.** Na modelových datech odlišit změnu správce bez změny identity služby od skutečného přepnutí účtu. Při duplicitním zpracování zůstane jediná událost. Příjemce bez oprávnění nesmí získat ani existenci konkrétní vazby.
+
+## Samostatný provoz · rozhodnutí 54 D
+
+Zůstává v platnosti Rozhodnutí 01. Zachovat čtení přes místní API i vyhodnocení bez dalších modulů. Společný formát nesmí změnit oprávnění ani zavést povinné odesílání ze stanice.
+
+Při přejímce ověřit spuštění bez ostatních produktů a opakované připojení bez dvojího zpracování. [Společné jádro](https://github.com/Anamax443/Guardian-Suite/blob/main/docs/Spolecne-jadro.md) vymezuje návrh sdílených pravidel a rozhraní.

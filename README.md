@@ -59,3 +59,5 @@ Repozitář je veřejný. Nezveřejňovat zde interní inventáře, skutečné a
 ## Vazby na Guardian Suite
 
 [Návrh předávání pozorování](docs/Integrace-Guardian-Suite.md) popisuje oddělení identity procesu od vlastníka služby a návaznost na [Dependency Guardian](https://github.com/Anamax443/Dependency-Guardian). Rozhodnutí 01 zůstává v platnosti.
+
+[Společné jádro Guardian Suite · rozhodnutí 54](https://github.com/Anamax443/Guardian-Suite/blob/main/docs/Spolecne-jadro.md) zachovává plný rozsah funkcí a samostatný provoz projektu. Integrace se zavádějí postupně.
