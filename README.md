@@ -46,7 +46,7 @@ Dokument zachycuje motivaci, požadavky, jejich vývoj, rozsah první fáze, ote
 - Chránit firmu i při neuváženém použití AI zaměstnanci; omezení musí vynucovat prostředí.
 - Zkoumat přímá i nepřímá oprávnění a cesty mezi stanicemi, identitami, daty, produkcí a zálohami.
 - Oddělit audit konfigurace, provozní telemetrii a případné strojové učení.
-- Neověřené oblasti uvádět jako neověřené. Žádný nástroj ani databáze zatím nejsou schválenou architekturou.
+- Neověřené oblasti uvádět jako neověřené. Technologický základ určuje bod 55 D.
 
 ## Stav
 
@@ -61,3 +61,7 @@ Repozitář je veřejný. Nezveřejňovat zde interní inventáře, skutečné a
 [Návrh předávání pozorování](docs/Integrace-Guardian-Suite.md) popisuje oddělení identity procesu od vlastníka služby a návaznost na [Dependency Guardian](https://github.com/Anamax443/Dependency-Guardian). Rozhodnutí 01 zůstává v platnosti.
 
 [Společné jádro Guardian Suite · rozhodnutí 54](https://github.com/Anamax443/Guardian-Suite/blob/main/docs/Spolecne-jadro.md) zachovává plný rozsah funkcí a samostatný provoz projektu. Integrace se zavádějí postupně.
+
+## [Rozhodnutí 55 D · technologický základ](docs/Access-Guardian-v0.6.md#technologie-55)
+
+Pro aplikační kód a služby Windows používáme C# a .NET 10 LTS. PostgreSQL je výchozí databáze pro nové úložiště. Python slouží pro experimenty a testy. Implementace a provozní ověření se evidují zvlášť.

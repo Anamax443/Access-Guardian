@@ -1284,3 +1284,13 @@ Případy 1–2 odlišují účty stejného nasazení, 3–4 dvě aplikace pod j
 **Meze důkazu.** Osm shod s předem zadanými očekáváními ověřuje pouze logiku této klasifikace. Model neobjevuje procesy, neověřuje použití AI, nekontroluje přístup na skutečném cíli a neměří detekční úspěšnost T26–T33.
 
 **Konec AG-0.6 · 13 číslovaných oddílů · 5 příloh · 20 pravidel · 33 testů · 3 modely Python a validátor T25.**
+
+<a id="technologie-55"></a>
+
+## Rozhodnutí 55 D · technologický základ
+
+**Schváleno 1. 1. 2027.** Pro aplikační kód a služby Windows používáme C# a .NET 10 LTS. PostgreSQL je výchozí databáze pro nové úložiště. Python slouží pro experimenty a testy.
+
+Pro AGReader a AGApi platí [Rozhodnutí 01](ROZHODNUTI-01-sber-pres-API.md). Spojení přes mTLS zahajuje server. Zachovat oddělené identity sběru, zápisu a přehledu. Scénář SQL Serveru ve v0.6 zůstává laboratorním podkladem. Bod 55 neschvaluje migraci ani nákup licence. Před výběrem konkrétního nasazení doložit oddělení oprávnění a atomický zápis dávky s pořadovým číslem podle R06 a R10. Testy R01–R10 zůstávají otevřené.
+
+Jde o rozhodnutí o vývoji. Provozní ověření a nasazení vyžadují samostatné doložení.
